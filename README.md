@@ -10,7 +10,7 @@ Through continuous research monitoring, longitudinal evidence analysis, and evol
 
 ## Research software
 
-- **[SUMMAMENS Core](https://github.com/summamens/summamens-core)** — an experimental, model-independent cognitive architecture prototype exploring persistent memory, traceable evidence and bounded collective decision-making. Includes runnable Python code, deterministic examples and tests. Early-stage research software, not a trained model.
+- **[SUMMAMENS Core](https://github.com/summamens/summamens-core)** — an experimental, model-independent cognitive architecture prototype exploring persistent memory, traceable evidence and bounded collective decision-making. Includes runnable Python code, deterministic examples and tests. Early-stage research software, not a trained model. [Interactive demonstration](https://huggingface.co/spaces/summamens/summamens-core).
 - **[Possible Minds Explorer](https://github.com/summamens/possible-minds-explorer)** — a dependency-free browser-based thought experiment. [Interactive demonstration](https://huggingface.co/spaces/summamens/possible-minds-explorer).
 
 ## Research and evidence
