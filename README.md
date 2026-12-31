@@ -2,27 +2,34 @@
 
 # The next evolution of mind.
 
-**What might come after intelligence?**
+**Independent research & analysis · Experimental cognitive architectures**
 
-SUMMAMENS explores possible minds: their purposes, their relationships and the futures they could open. Six perspectives invite you to examine possibilities without treating speculation as fact.
+SUMMAMENS is an independent research and analysis platform dedicated to the evolution of machine intelligence, emerging cognitive architectures, and the relationship between human and artificial minds.
 
-### Explore
+Through continuous research monitoring, longitudinal evidence analysis, and evolving research syntheses, SUMMAMENS examines the foundations, capabilities, limitations, and implications of emerging forms of intelligence.
 
-- **[Possible Minds Explorer](https://huggingface.co/spaces/summamens/possible-minds-explorer)** — our interactive thought experiment, with the animated FIG. 001.
-- **[The source](https://github.com/summamens/possible-minds-explorer)** — a small, dependency-free browser experience with accessible controls and reduced-motion support.
-- **[Perspectives](https://summamens.com/perspectives)** — six directions for thinking about future minds.
-- **[Signals](https://summamens.com/signals)** — recent research, ideas and forecasts selected and contextualised by SUMMAMENS, with original sources credited.
+## Research software
 
-### The six perspectives
+- **[SUMMAMENS Core](https://github.com/summamens/summamens-core)** — an experimental, model-independent cognitive architecture prototype exploring persistent memory, traceable evidence and bounded collective decision-making. Includes runnable Python code, deterministic examples and tests. Early-stage research software, not a trained model.
+- **[Possible Minds Explorer](https://github.com/summamens/possible-minds-explorer)** — a dependency-free browser-based thought experiment. [Interactive demonstration](https://huggingface.co/spaces/summamens/possible-minds-explorer).
 
-Beyond intelligence · Shared minds · Human × machine · Artificial experience · Self-transforming minds · Unfamiliar intelligences
+## Research and evidence
 
-### Follow the exploration
+- **[Perspectives](https://summamens.com/perspectives)** — eleven evolving research syntheses addressing possible forms of intelligence.
+- **[Signals](https://summamens.com/signals)** — a longitudinal, source-attributed research archive with editorial interpretations.
+- **[Public Signals data](https://summamens.com/api/signals)** — structured, read-only research data.
+- **[Methodology](https://summamens.com/about#reading-method)** — the SUMMAMENS reading framework, its distinctions between findings and interpretations, and its limits.
+
+### Eleven perspectives
+
+Beyond Intelligence · Shared Minds · Human × Machine · Artificial Experience · Self-Transforming Minds · Plural Minds · Embodied Minds · Persistent Minds · Living & Non-Human Minds · Autonomous Minds · Emergent Civilizations
+
+## Research dialogue
 
 [SUMMAMENS](https://summamens.com) · [Hugging Face](https://huggingface.co/summamens) · [X](https://x.com/summamens) · [LinkedIn](https://www.linkedin.com/company/summamens/)
 
-Ideas and brand enquiries: **info@summamens.com**
+Research dialogue and enquiries: **info@summamens.com**
 
 ---
 
-An independent exploration. Possibilities remain open.
+Independent research & analysis. Possibilities remain open.
